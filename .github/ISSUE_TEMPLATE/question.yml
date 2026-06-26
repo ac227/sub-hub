@@ -1,0 +1,35 @@
+{
+  'labels': ['default'],
+  'body':
+    [
+      {
+        'type': 'markdown',
+        'options':
+          {
+            'value': "Thanks for opening an issue! Please delete this text before submitting.\n\nIf you are reporting a security vulnerability, follow the process in [SECURITY.md](../../SECURITY.md) instead of opening a public issue.",
+          },
+      },
+      {
+        'type': 'input',
+        'id': 'version',
+        'attributes':
+          {
+            'label': 'Sub Hub version',
+            'placeholder': 'e.g. 1.0.0',
+            'description': 'The version of Sub Hub you are running.',
+          },
+        'validations': { 'required': true },
+      },
+      {
+        'type': 'textarea',
+        'id': 'summary',
+        'attributes':
+          {
+            'label': 'Summary',
+            'description': 'A short description of the question or issue.',
+            'placeholder': 'What happened or what do you want to know?',
+          },
+        'validations': { 'required': true },
+      },
+    ],
+}

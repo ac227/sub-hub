@@ -1,0 +1,19 @@
+# Cloudflare Workers 部署配置示例
+# 使用方式：cp wrangler.example.toml wrangler.toml，然后按需修改。
+# 注意：不要把真实的 TOKEN 放在这里，使用 `npx wrangler secret put TOKEN` 注入。
+
+name = "sub-hub"
+main = "src/index.ts"
+compatibility_date = "2024-06-20"
+
+# 如需绑定自定义域名，请取消注释并修改：
+# routes = [
+#   { pattern = "sub.example.com/*", custom_domain = true }
+# ]
+
+[vars]
+# JSON 字符串。结构：[ { "name": "显示名", "url": "订阅地址" }, ... ]
+SUBSCRIPTIONS = '[]'
+
+[observability]
+enabled = true

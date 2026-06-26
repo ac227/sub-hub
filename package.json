@@ -1,0 +1,48 @@
+{
+  "name": "Sub Hub",
+  "description": "把多个机场订阅合并成单一 Clash 订阅，基于 Cloudflare Workers。",
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.ts",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . --ext .ts",
+    "lint:fix": "eslint . --ext .ts --fix",
+    "format": "prettier --write \"**/*.{ts,json,md,yml,yaml}\"",
+    "format:check": "prettier --check \"**/*.{ts,json,md,yml,yaml}\""
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240620.0",
+    "@typescript-eslint/eslint-plugin": "^7.18.0",
+    "@typescript-eslint/parser": "^7.18.0",
+    "eslint": "^8.57.0",
+    "prettier": "^3.3.3",
+    "typescript": "^5.4.5",
+    "wrangler": "^3.60.0"
+  },
+  "keywords": [
+    "clash",
+    "subscription",
+    "v2ray",
+    "vmess",
+    "trojan",
+    "shadowsocks",
+    "cloudflare-workers",
+    "proxy"
+  ],
+  "homepage": "https://github.com/ac227/sub-hub#readme",
+  "bugs": {
+    "url": "https://github.com/ac227/sub-hub/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ac227/sub-hub.git"
+  },
+  "author": "Sub Hub Contributors"
+}

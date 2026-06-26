@@ -1,0 +1,20 @@
+# Cloudflare Workers 部署配置
+# 注意：不要把真实的 TOKEN 放在这里，使用 `npx wrangler secret put TOKEN` 注入。
+
+name = "sub-hub"
+main = "src/index.ts"
+compatibility_date = "2024-06-20"
+
+# 可选：自定义域名
+# routes = [
+#   { pattern = "sub.example.com/*", custom_domain = true }
+# ]
+
+[vars]
+# 默认订阅配置（占位示例）。
+# 你可以直接修改此处，或在 Cloudflare Dashboard → Workers → Settings → Variables 中覆盖。
+SUBSCRIPTIONS = '[{"name":"示例订阅","url":"https://example.com/sub"}]'
+
+# 观察性 / 调试
+[observability]
+enabled = true
