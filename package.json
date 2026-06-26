@@ -21,7 +21,7 @@
     "@cloudflare/workers-types": "^4.20240620.0",
     "@typescript-eslint/eslint-plugin": "^7.18.0",
     "@typescript-eslint/parser": "^7.18.0",
-    "eslint": "^8.57.0",
+    "eslint": "^10.5.0",
     "prettier": "^3.3.3",
     "typescript": "^5.4.5",
     "wrangler": "^3.60.0"
